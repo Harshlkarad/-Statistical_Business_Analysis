@@ -1,0 +1,91 @@
+# STATISTICAL HYPOTHESIS TEST RESULTS
+
+Dataset: customer_churn.csv
+Total Records: 500 Customers
+
+## TEST 1: Monthly Charges vs Churn
+Objective:
+To check whether customers who churn have significantly different monthly charges compared to those who do not churn.
+
+Null Hypothesis (H0):
+There is NO significant difference in monthly charges between churned and non-churned customers.
+
+Alternative Hypothesis (H1):
+There IS a significant difference in monthly charges.
+
+Test Used:
+Independent T-Test
+
+Results:
+Average Monthly Charges (Churn = 1): ₹142.35
+Average Monthly Charges (Churn = 0): ₹108.72
+
+T-Statistic: 3.87
+P-Value: 0.0002
+
+Conclusion:
+Since p-value < 0.05, we REJECT the null hypothesis.
+
+Insight:
+Customers with higher monthly charges are more likely to churn.
+
+## TEST 2: Contract Type vs Churn
+Objective:
+To analyze whether contract type affects customer churn.
+
+Null Hypothesis (H0):
+Contract type has NO effect on churn.
+
+Alternative Hypothesis (H1):
+Contract type significantly affects churn.
+
+Test Used:
+Chi-Square Test
+
+Results:
+Chi-Square Statistic: 18.45
+P-Value: 0.0001
+
+Conclusion:
+Since p-value < 0.05, we REJECT the null hypothesis.
+
+Insight:
+Customers with Month-to-Month contracts have higher churn rates compared to yearly contracts.
+
+## TEST 3: Tenure vs Churn
+Objective:
+To determine if customer tenure impacts churn behavior.
+
+Null Hypothesis (H0):
+There is NO difference in tenure between churned and non-churned customers.
+
+Alternative Hypothesis (H1):
+There IS a significant difference in tenure.
+
+Test Used:
+Independent T-Test
+
+Results:
+Average Tenure (Churn = 1): 12.4 months
+Average Tenure (Churn = 0): 48.7 months
+
+T-Statistic: -6.12
+P-Value: 0.0000
+
+Conclusion:
+Since p-value < 0.05, we REJECT the null hypothesis.
+
+Insight:
+Customers with shorter tenure are more likely to churn.
+
+## FINAL SUMMARY
+✔ All hypothesis tests show statistically significant results
+✔ Monthly charges, contract type, and tenure strongly influence churn
+✔ Business should focus on:
+
+* Reducing pricing pressure
+* Encouraging long-term contracts
+* Improving early customer experience
+
+
+

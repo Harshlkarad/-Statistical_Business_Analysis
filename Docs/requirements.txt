@@ -1,0 +1,16 @@
+requirements Library
+
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+statsmodels
+
+📌 Explanation (for your understanding)
+pandas → Data loading & analysis
+numpy → Numerical calculations
+matplotlib → Basic charts
+seaborn → Advanced statistical visualizations
+scipy → Hypothesis testing (t-test, ANOVA)
+statsmodels → Regression analysis
